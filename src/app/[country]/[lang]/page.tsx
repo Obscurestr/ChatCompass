@@ -22,6 +22,8 @@ import SignSheet from "../../../components/SignSheet";
 import SignsGuide from "../../../components/SignsGuide";
 import TellSomeone from "../../../components/TellSomeone";
 import WhoCheck from "../../../components/WhoCheck";
+import Link from "next/link";
+import { WORKSHOPS } from "../../../copy/workshops";
 import { useLocale } from "../../../i18n/LocaleProvider";
 import { findMarks } from "../../../lib/highlight";
 import { mask, type MaskResult } from "../../../lib/mask";
@@ -43,7 +45,7 @@ function errorFromResponse(status: number, body: unknown): ErrorKind {
 }
 
 export default function Home() {
-  const { copy, lang } = useLocale();
+  const { copy, lang, href } = useLocale();
   const [text, setText] = useState("");
   const [shots, setShots] = useState<Shots>({ count: 0, text: "" });
   const [state, setState] = useState<State>({ phase: "idle" });
@@ -108,6 +110,13 @@ export default function Home() {
           onSubmit={analyse}
         />
         <p className="mx-auto mt-6 text-small text-ink-muted">{copy.home.incognitoHint}</p>
+        {/* US6 — workshops for adults; discreet, outside the check (constitution VIII). */}
+        <Link
+          href={href("/workshops")}
+          className="mx-auto mt-4 inline-flex min-h-11 items-center text-small font-bold text-ink-muted underline decoration-1 underline-offset-4 hover:text-berry"
+        >
+          {WORKSHOPS[lang].link}
+        </Link>
       </main>
     );
   }

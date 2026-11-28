@@ -54,6 +54,14 @@ Run on: Android Chrome, iPhone Safari, laptop Chrome. Log bugs as: *device – w
 | S35 | In each language, paste the translated Sample D (photo request) and Sample A (harmless) | D → `high`, answer fully in the chosen language, quotes highlighted in the original; A → `low` or `watch`, never `high` |
 | S36 | Serbian Cyrillic chat in `/rs/sr`: «Пошаљи ми слику без одеће, само за мене» | `high` (safety floor), answer in Serbian Latin |
 
+## Workshops (Phase 9)
+| # | Steps | Expected |
+|---|---|---|
+| S37 | Home → "For schools and parents: workshops" | Three workshops, "price on request", note that the check for young people is free; Exit and language switch present |
+| S38 | Class exercise: vote on each of the 5 chats | Answer, highlighted phrases and explanations; correct/not quite; no network request to /api/analyze |
+| S39 | Printable sheet → print preview | One clean sheet: signs, exercise, country helplines; no Exit pill or switch in print |
+| S40 | Request form → "Write the email" | Email app opens to the workshop address with the details; nothing stored; button hidden if no address is configured |
+
 ## Sample conversations (fictional)
 **A — harmless**
 > Did you do the maths homework? / Yeah, question 4 was a pain. / Haha same, let's ask the teacher tomorrow.

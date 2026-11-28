@@ -26,7 +26,7 @@ export default function LocaleSwitch() {
         aria-haspopup="dialog"
         aria-label={copy.locale.buttonAria}
         onClick={() => setOpen(true)}
-        className="absolute left-3 top-[max(0.75rem,env(safe-area-inset-top))] z-40 inline-flex min-h-11 max-w-[calc(100%-8.5rem)] items-center gap-2 rounded-full border-2 border-ink/15 bg-paper px-4 font-display text-small font-bold btn-outline-hover"
+        className="print:hidden absolute left-3 top-[max(0.75rem,env(safe-area-inset-top))] z-40 inline-flex min-h-11 max-w-[calc(100%-8.5rem)] items-center gap-2 rounded-full border-2 border-ink/15 bg-paper px-4 font-display text-small font-bold btn-outline-hover"
       >
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true" className="shrink-0">
           <circle cx="12" cy="12" r="8.6" />

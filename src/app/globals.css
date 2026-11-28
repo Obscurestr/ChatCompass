@@ -44,10 +44,14 @@
 
 /* Macedonian is Cyrillic; Quicksand and Atkinson have none. Swap in the Cyrillic look-alikes (plan.md → Type).
    Also for single Macedonian words on other pages (country picker, language switch). */
+/* The variable swap must stay OUTSIDE any @layer: next/font sets these variables unlayered on <html>,
+   and unlayered rules always beat layered ones. */
+[lang="mk"] {
+  --font-quicksand: var(--font-comfortaa);
+  --font-atkinson: var(--font-nunito);
+}
 @layer base {
   [lang="mk"] {
-    --font-quicksand: var(--font-comfortaa);
-    --font-atkinson: var(--font-nunito);
     font-family: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
   }
 }

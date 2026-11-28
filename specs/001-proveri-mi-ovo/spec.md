@@ -81,6 +81,16 @@ A short swipeable "Warning signs" guide explains the common patterns with one il
 
 **Why this priority**: Nice for the pitch and for prevention; first to cut.
 
+### User Story 6 — Workshops for schools and parents (Priority: P2)
+A teacher, school psychologist, parent or organisation sees the workshops on offer (students, parents, teachers), runs a free class exercise on a projector, prints a free warning-signs sheet, and asks for a workshop or offers to sponsor one. This is the project's income; the check for children stays free.
+
+**Independent Test**: From the home screen open "For schools and parents: workshops", start the class exercise, vote on a made-up chat, see the answer with highlighted phrases; open the printable sheet; fill in the request and see the email app open with the details.
+
+**Acceptance Scenarios**:
+1. **Given** the workshops page, **Then** it lists three workshops (students, parents, teachers) with audience, length and content, "price on request", and states that the check for young people is free.
+2. **Given** the class exercise, **When** the class picks an answer for a made-up chat, **Then** the right answer, the highlighted phrases and why they matter are shown; no AI call is made and nothing is stored.
+3. **Given** the request form, **When** it is submitted, **Then** the visitor's email app opens with the request filled in; the page itself sends and stores nothing.
+
 ### Edge Cases
 - Empty or very short input (< 20 characters): the button stays disabled with a hint about what to paste.
 - Very long input (> 6,000 characters): she is asked to paste the most recent or most worrying part.
@@ -119,6 +129,10 @@ A short swipeable "Warning signs" guide explains the common patterns with one il
 - **FR-023**: All UI copy MUST exist in Serbian (Latin), Croatian, Bosnian, Montenegrin, Macedonian (Cyrillic), Albanian and English; every screen MUST offer a language switch and a way back to the country picker.
 - **FR-024**: Help contacts MUST be per country (child helpline + police at minimum); a contact not yet verified by a human shows "Number not verified yet".
 - **FR-025**: The safety floor (FR-006), the "never safe" rule (FR-010) and screenshot reading (FR-018) MUST work for every supported language (Serbian Cyrillic included); screenshots are read with the OCR model of the chosen language.
+- **FR-026** (P2): The system SHOULD offer a workshops section for schools, organisations and parents, linked discreetly from the home screen and never shown inside a check; the check, guides and help stay free with no ads or paywall (constitution VIII).
+- **FR-027** (P2): The workshops section SHOULD include a projector-friendly class exercise with made-up chats in every UI language (vote → answer with highlighted phrases and explanations), running entirely on the device.
+- **FR-028** (P2): The workshops section SHOULD offer a free printable warning-signs sheet with an exercise and the country's helplines.
+- **FR-029** (P2): Workshop requests and sponsorship offers MUST go through the visitor's own email app (mailto) to the address in `NEXT_PUBLIC_WORKSHOP_EMAIL`; the app stores and sends nothing. Without an address the request button is hidden.
 - **FR-017**: The system SHOULD offer a demo fallback (pre-recorded results for the sample set) when the AI service is unavailable, enabled only by env flag.
 
 ### Key Entities

@@ -1,6 +1,6 @@
 # Proveri — Project Constitution
 
-**Version**: 1.3.0 | **Ratified**: 2026-11-26 | **Amended**: 2026-11-27 (country picker; app in the language of each Western Balkans country, English kept as an option) | **Context**: SheSafe Online Regional Hackathon, 26–29 Nov 2026, Case 3 "Grooming and trust"
+**Version**: 1.4.0 | **Ratified**: 2026-11-26 | **Amended**: 2026-11-28 (workshops for schools and parents as the income; the check for children stays free) | **Context**: SheSafe Online Regional Hackathon, 26–29 Nov 2026, Case 3 "Grooming and trust"
 
 Proveri ("Check it") lets a teenager privately check whether an online conversation shows warning signs of grooming, understand why, and reach a real person for help — before the situation escalates.
 
@@ -30,6 +30,9 @@ A frightened user needs a screen that feels safe. Visual quality is a requiremen
 
 ### VII. Hackathon scope discipline
 Three days, one developer, one manual tester. Prefer the simplest thing that demos well and is honest. No feature ships without a manual test path in `quickstart.md`. Anything not in P1 is cut first.
+
+### VIII. Free for children, paid only by adults
+The check, the guides and help for young people are free, forever, with no ads, no paywall and no upsell anywhere in their flow. Income comes only from workshops and materials for schools, organisations and parents, and from sponsors who pay for workshops. The workshops section is reached from a small link, never interrupts a check, and collects nothing: a booking request is an email the visitor writes in their own email app.
 
 ## Constraints
 - Stack: Next.js (App Router) + TypeScript + Tailwind CSS, deployed on Vercel. One server route calls the Claude API.

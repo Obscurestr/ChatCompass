@@ -30,7 +30,7 @@ export function QuickExitButton() {
       onClick={quickExit}
       aria-label={copy.quickExit.aria}
       title={copy.quickExit.hint}
-      className="fixed right-3 top-[max(0.75rem,env(safe-area-inset-top))] z-50 inline-flex min-h-11 items-center rounded-full border-2 border-ink bg-paper px-5 font-display font-bold text-ink btn-outline-hover"
+      className="print:hidden fixed right-3 top-[max(0.75rem,env(safe-area-inset-top))] z-50 inline-flex min-h-11 items-center rounded-full border-2 border-ink bg-paper px-5 font-display font-bold text-ink btn-outline-hover"
     >
       {copy.quickExit.label}
     </button>

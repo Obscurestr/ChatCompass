@@ -18,3 +18,7 @@ export const MAX_SCREENSHOTS = 5;
 export const MAX_SIGNS = 6;
 export const MIN_NEXT_STEPS = 2;
 export const MAX_NEXT_STEPS = 4;
+
+// Workshop requests and sponsorship offers go to this address through the visitor's own email app (FR-029).
+// Empty → the request button is hidden.
+export const WORKSHOP_EMAIL = process.env.NEXT_PUBLIC_WORKSHOP_EMAIL || "";

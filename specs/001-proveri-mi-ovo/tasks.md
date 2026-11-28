@@ -101,6 +101,14 @@
 - [ ] T048 (Team) Native-speaker review of each language's copy and floor phrases — *manual*
 - [ ] T049 **QA: S32–S36**
 
+## Phase 9: Workshops — income (US6, constitution v1.4.0)
+- [x] T050 [US6] `copy/workshops.ts` (all languages): offer, class exercise (5 made-up chats with marks), printable sheet, request form
+- [x] T051 [US6] `/[country]/[lang]/workshops`: three packages ("price on request"), free-for-children note, class exercise and materials links, request form → mailto, sponsor block; discreet link from the home screen
+- [x] T052 [P] [US6] `/workshops/class` — `ClassExercise.tsx`: projector-size chat, vote, answer with marks and explanations, next/restart
+- [x] T053 [P] [US6] `/workshops/print` — printable warning-signs sheet + exercise + country helplines; print styles hide Exit and the language switch
+- [ ] T054 (Team) Set `NEXT_PUBLIC_WORKSHOP_EMAIL` on Vercel; decide prices
+- [ ] T055 **QA: S37–S40**
+
 ## Dependencies
 - T001 → everything. T006 → T012, T019. T011 → T012. T012 → T019.
 - US1 (Phase 3) → US2 (Phase 4). US3 is independent after T013.
