@@ -15,6 +15,24 @@ import { useLocale } from "../../../../i18n/LocaleProvider";
 import { COUNTRY_INFO } from "../../../../i18n/locales";
 import { mailtoLink, requestMail } from "../../../../lib/workshopMail";
 
+// Hand-drawn style icons for the three groups: students (backpack), parents (two people), teachers (board).
+const GROUP_ICONS = [
+  <>
+    <path d="M15 17.5c0-4.3 4-7.5 9-7.5s9 3.2 9 7.5V38c0 1.2-.9 2-2 2H17c-1.1 0-2-.8-2-2z" />
+    <path d="M20 10.6c.3-2.4 1.9-3.8 4-3.8s3.7 1.4 4 3.8M19 25.5h10v7.2H19zM15 22.5h18" />
+  </>,
+  <>
+    <circle cx="17.5" cy="15.5" r="5" />
+    <circle cx="32" cy="18.5" r="4" />
+    <path d="M8.5 38c.6-7.4 4.3-11.6 9-11.6s8.4 4.2 9 11.6M26.6 30.2c1.3-2.6 3.2-4 5.4-4 4 0 6.6 3.9 7 11.8" />
+  </>,
+  <>
+    <path d="M8.5 10.5h31v20h-31z" />
+    <path d="M14 39.5l4.5-9M34 39.5l-4.5-9M15 17h12M15 22.5h8" />
+    <path d="M33 25.5l2.5-2.5" />
+  </>,
+];
+
 const input =
   "mt-1 block min-h-11 w-full rounded-[14px] border-2 border-ink/20 bg-paper px-4 py-2 focus:border-berry focus:outline-none";
 
@@ -44,15 +62,20 @@ export default function WorkshopsPage() {
         <p className="mx-auto mt-4 inline-block rounded-full bg-marker-mint px-4 py-1.5 text-small font-bold">{w.freeNote}</p>
       </header>
 
-      <section className="mt-12" aria-labelledby="packages">
-        <h2 id="packages" className="text-center text-section">
+      <section className="mt-12 rounded-sheet bg-blush px-5 py-8 text-center" aria-labelledby="packages">
+        <h2 id="packages" className="text-section">
           {w.packagesTitle}
         </h2>
-        <p className="mx-auto mt-3 text-center">{w.packagesLead}</p>
-        <ul className="mt-4 flex flex-wrap justify-center gap-2">
-          {w.packages.map((p) => (
-            <li key={p.name} className="rounded-full border-2 border-ink bg-paper px-5 py-2 font-display font-bold">
-              {p.name}
+        <p className="mx-auto mt-2 text-ink-muted">{w.packagesLead}</p>
+        <ul className="mt-6 grid gap-3 sm:grid-cols-3">
+          {w.groups.map((name, i) => (
+            <li key={name} className="flex items-center gap-4 rounded-sheet border-2 border-ink bg-paper px-4 py-3 text-left sm:flex-col sm:justify-start sm:gap-3 sm:py-6 sm:text-center">
+              <span aria-hidden="true" className="grid size-16 shrink-0 place-items-center rounded-full bg-blush">
+                <svg viewBox="6 5 36 36" width="40" height="40" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+                  {GROUP_ICONS[i]}
+                </svg>
+              </span>
+              <span className="font-display text-[1.125rem] font-bold leading-snug">{name}</span>
             </li>
           ))}
         </ul>

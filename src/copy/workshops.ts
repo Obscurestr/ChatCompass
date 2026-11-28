@@ -24,6 +24,7 @@ const en = {
   freeNote: "The check for young people is free, and always will be.",
   packagesTitle: "What we offer",
   packagesLead: "We run workshops for these groups:",
+  groups: ["Students", "Parents", "Teachers and school psychologists"],
   priceOnRequest: "Price on request",
   packages: [
     {
@@ -182,6 +183,7 @@ const sr: BaseCopy = {
   freeNote: "Provera za mlade je besplatna i uvek će biti.",
   packagesTitle: "Šta nudimo",
   packagesLead: "Držimo radionice za ove grupe:",
+  groups: ["Učenici", "Roditelji", "Nastavnici i školski psiholozi"],
   priceOnRequest: "Cena na upit",
   packages: [
     {
@@ -338,6 +340,7 @@ const hr: BaseCopy = {
   freeNote: "Provjera za mlade je besplatna i uvijek će biti.",
   packagesTitle: "Što nudimo",
   packagesLead: "Održavamo radionice za ove skupine:",
+  groups: ["Učenici", "Roditelji", "Nastavnici i školski psiholozi"],
   priceOnRequest: "Cijena na upit",
   packages: [
     {
@@ -494,6 +497,7 @@ const bs: BaseCopy = {
   freeNote: "Provjera za mlade je besplatna i uvijek će biti.",
   packagesTitle: "Šta nudimo",
   packagesLead: "Održavamo radionice za ove grupe:",
+  groups: ["Učenici", "Roditelji", "Nastavnici, pedagozi i psiholozi"],
   priceOnRequest: "Cijena na upit",
   packages: [
     {
@@ -670,6 +674,7 @@ const mk: BaseCopy = {
   freeNote: "Проверката за младите е бесплатна и секогаш ќе биде.",
   packagesTitle: "Што нудиме",
   packagesLead: "Држиме работилници за овие групи:",
+  groups: ["Ученици", "Родители", "Наставници и училишни психолози"],
   priceOnRequest: "Цена на барање",
   packages: [
     {
@@ -826,6 +831,7 @@ const sq: BaseCopy = {
   freeNote: "Kontrolli për të rinjtë është falas dhe do të jetë gjithmonë.",
   packagesTitle: "Çfarë ofrojmë",
   packagesLead: "Mbajmë punëtori për këto grupe:",
+  groups: ["Nxënësit", "Prindërit", "Mësuesit dhe psikologët e shkollës"],
   priceOnRequest: "Çmimi sipas kërkesës",
   packages: [
     {
