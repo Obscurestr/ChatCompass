@@ -17,6 +17,7 @@ export interface WorkshopExtra {
   chats: PracticeChat[];
   discussTitle: string;
   quizCta: string;
+  chooseChat: string;
   quizTitle: string;
   quizIntro: string;
   quizStart: string;
@@ -32,6 +33,7 @@ export interface WorkshopExtra {
     restart: string;
     done: string;
     progress: (i: number, n: number) => string;
+    choose: string;
     items: QuizItem[];
   };
 }
@@ -110,8 +112,9 @@ const en: WorkshopExtra = {
   ],
   discussTitle: "Questions for the class",
   quizCta: "Next: true or false?",
+  chooseChat: "Choose a chat",
   quizTitle: "Quiz: true or false",
-  quizIntro: "Six statements about staying safe online, for a quick check and a class discussion.",
+  quizIntro: "Thirty statements about staying safe online, for a quick check and a class discussion.",
   quizStart: "Start the quiz",
   quiz: {
     title: "True or false?",
@@ -125,6 +128,7 @@ const en: WorkshopExtra = {
     restart: "Start again",
     done: "That's the end of the quiz. Which statement surprised you most?",
     progress: (i, n) => `Statement ${i} of ${n}`,
+    choose: "Choose a statement",
     items: [
       { statement: "If someone says they're your age, they are.", answer: false, why: "Online, people can lie about their age, name and photos. That's why it's worth checking who someone really is." },
       { statement: "Grooming only happens with strangers.", answer: false, why: "It can be someone you know, or someone who acts like a friend online." },
@@ -210,8 +214,9 @@ const sr: WorkshopExtra = {
   ],
   discussTitle: "Pitanja za razgovor",
   quizCta: "Dalje: tačno ili netačno?",
+  chooseChat: "Izaberi čet",
   quizTitle: "Kviz: tačno ili netačno",
-  quizIntro: "Šest tvrdnji o bezbednosti na internetu, za brzu proveru znanja i razgovor.",
+  quizIntro: "Trideset tvrdnji o bezbednosti na internetu, za brzu proveru znanja i razgovor.",
   quizStart: "Pokreni kviz",
   quiz: {
     title: "Tačno ili netačno?",
@@ -225,6 +230,7 @@ const sr: WorkshopExtra = {
     restart: "Počni ponovo",
     done: "To je kraj kviza. Koja tvrdnja vas je najviše iznenadila?",
     progress: (i, n) => `Tvrdnja ${i} od ${n}`,
+    choose: "Izaberi tvrdnju",
     items: [
       { statement: "Ako neko kaže da je tvojih godina, onda jeste.", answer: false, why: "Na internetu ljudi mogu da lažu o godinama, imenu i slikama. Zato je dobro proveriti ko je ta osoba." },
       { statement: "Grooming se dešava samo sa strancima.", answer: false, why: "To može biti i neko koga poznaješ ili neko ko se predstavlja kao prijatelj." },
@@ -310,8 +316,9 @@ const hr: WorkshopExtra = {
   ],
   discussTitle: "Pitanja za razgovor",
   quizCta: "Dalje: točno ili netočno?",
+  chooseChat: "Odaberi chat",
   quizTitle: "Kviz: točno ili netočno",
-  quizIntro: "Šest tvrdnji o sigurnosti na internetu, za brzu provjeru znanja i razgovor.",
+  quizIntro: "Trideset tvrdnji o sigurnosti na internetu, za brzu provjeru znanja i razgovor.",
   quizStart: "Pokreni kviz",
   quiz: {
     title: "Točno ili netočno?",
@@ -325,6 +332,7 @@ const hr: WorkshopExtra = {
     restart: "Počni ispočetka",
     done: "To je kraj kviza. Koja vas je tvrdnja najviše iznenadila?",
     progress: (i, n) => `Tvrdnja ${i} od ${n}`,
+    choose: "Odaberi tvrdnju",
     items: [
       { statement: "Ako netko kaže da je tvojih godina, onda jest.", answer: false, why: "Na internetu ljudi mogu lagati o godinama, imenu i slikama. Zato je dobro provjeriti tko je ta osoba." },
       { statement: "Grooming se događa samo sa strancima.", answer: false, why: "To može biti i netko koga poznaješ ili netko tko se predstavlja kao prijatelj." },
@@ -410,8 +418,9 @@ const bs: WorkshopExtra = {
   ],
   discussTitle: "Pitanja za razgovor",
   quizCta: "Dalje: tačno ili netačno?",
+  chooseChat: "Izaberi chat",
   quizTitle: "Kviz: tačno ili netačno",
-  quizIntro: "Šest tvrdnji o sigurnosti na internetu, za brzu provjeru znanja i razgovor.",
+  quizIntro: "Trideset tvrdnji o sigurnosti na internetu, za brzu provjeru znanja i razgovor.",
   quizStart: "Pokreni kviz",
   quiz: {
     title: "Tačno ili netačno?",
@@ -425,6 +434,7 @@ const bs: WorkshopExtra = {
     restart: "Počni ponovo",
     done: "To je kraj kviza. Koja vas je tvrdnja najviše iznenadila?",
     progress: (i, n) => `Tvrdnja ${i} od ${n}`,
+    choose: "Izaberi tvrdnju",
     items: [
       { statement: "Ako neko kaže da je tvojih godina, onda jeste.", answer: false, why: "Na internetu ljudi mogu lagati o godinama, imenu i slikama. Zato je dobro provjeriti ko je ta osoba." },
       { statement: "Grooming se dešava samo sa strancima.", answer: false, why: "To može biti i neko koga poznaješ ili neko ko se predstavlja kao prijatelj." },
@@ -510,8 +520,9 @@ const mk: WorkshopExtra = {
   ],
   discussTitle: "Прашања за разговор",
   quizCta: "Понатаму: точно или неточно?",
+  chooseChat: "Избери чет",
   quizTitle: "Квиз: точно или неточно",
-  quizIntro: "Шест тврдења за безбедноста на интернет, за брза проверка на знаењето и разговор.",
+  quizIntro: "Триесет тврдења за безбедноста на интернет, за брза проверка на знаењето и разговор.",
   quizStart: "Започни го квизот",
   quiz: {
     title: "Точно или неточно?",
@@ -525,6 +536,7 @@ const mk: WorkshopExtra = {
     restart: "Почни одново",
     done: "Тоа е крајот на квизот. Кое тврдење најмногу ве изненади?",
     progress: (i, n) => `Тврдење ${i} од ${n}`,
+    choose: "Избери тврдење",
     items: [
       { statement: "Ако некој каже дека е на твоја возраст, тогаш е.", answer: false, why: "На интернет луѓето можат да лажат за возраста, името и сликите. Затоа е добро да се провери кој е таа личност." },
       { statement: "Грумингот се случува само со странци.", answer: false, why: "Тоа може да биде и некој што го познаваш или некој што се претставува како пријател." },
@@ -610,8 +622,9 @@ const sq: WorkshopExtra = {
   ],
   discussTitle: "Pyetje për diskutim",
   quizCta: "Më tej: e vërtetë apo e gabuar?",
+  chooseChat: "Zgjidh bisedën",
   quizTitle: "Kuiz: e vërtetë apo e gabuar",
-  quizIntro: "Gjashtë pohime për sigurinë në internet, për një kontroll të shpejtë të njohurive dhe për diskutim.",
+  quizIntro: "Tridhjetë pohime për sigurinë në internet, për një kontroll të shpejtë të njohurive dhe për diskutim.",
   quizStart: "Fillo kuizin",
   quiz: {
     title: "E vërtetë apo e gabuar?",
@@ -625,6 +638,7 @@ const sq: WorkshopExtra = {
     restart: "Fillo nga e para",
     done: "Ky është fundi i kuizit. Cili pohim ju habiti më shumë?",
     progress: (i, n) => `Pohimi ${i} nga ${n}`,
+    choose: "Zgjidh pohimin",
     items: [
       { statement: "Nëse dikush thotë se është në moshën tënde, atëherë është.", answer: false, why: "Në internet njerëzit mund të gënjejnë për moshën, emrin dhe fotot. Prandaj është mirë të kontrollosh kush është ai person." },
       { statement: "Grooming-u ndodh vetëm me të huaj.", answer: false, why: "Mund të jetë edhe dikush që e njeh, ose dikush që paraqitet si mik." },

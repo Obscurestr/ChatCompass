@@ -9,6 +9,7 @@ import { useState } from "react";
 import { shortSources } from "../config/sources";
 import { WORKSHOPS, type PracticeChat } from "../copy/workshops";
 import { useLocale } from "../i18n/LocaleProvider";
+import JumpTo from "./JumpTo";
 import { findQuote } from "../lib/highlight";
 import type { Risk } from "../lib/schema";
 
@@ -77,6 +78,15 @@ export default function ClassExercise() {
   return (
     <div>
       <p className="label-doodle text-center">{c.progress(index + 1, c.chats.length)}</p>
+      <JumpTo
+        label={c.choose}
+        count={c.chats.length}
+        current={index}
+        onPick={(i) => {
+          setIndex(i);
+          setVote(null);
+        }}
+      />
 
       {/* The chat, large enough to read from the back of a classroom. */}
       <div className="mt-4 space-y-3 rounded-sheet border-2 border-ink bg-paper p-5 text-[1.125rem] md:text-[1.375rem]">

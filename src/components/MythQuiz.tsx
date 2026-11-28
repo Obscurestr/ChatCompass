@@ -5,6 +5,7 @@
 import { useState } from "react";
 import { WORKSHOPS } from "../copy/workshops";
 import { useLocale } from "../i18n/LocaleProvider";
+import JumpTo from "./JumpTo";
 
 export default function MythQuiz() {
   const { lang } = useLocale();
@@ -40,6 +41,15 @@ export default function MythQuiz() {
   return (
     <div>
       <p className="label-doodle text-center">{q.progress(index + 1, q.items.length)}</p>
+      <JumpTo
+        label={q.choose}
+        count={q.items.length}
+        current={index}
+        onPick={(i) => {
+          setIndex(i);
+          setVote(null);
+        }}
+      />
       <p className="mt-4 rounded-sheet border-2 border-ink bg-paper p-6 text-center font-display text-[1.375rem] font-bold leading-snug md:text-[1.75rem]">
         {item.statement}
       </p>

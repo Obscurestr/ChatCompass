@@ -6,6 +6,7 @@
 import type { Lang } from "../i18n/locales";
 import type { SignCategory } from "../lib/schema";
 import { WORKSHOP_EXTRA, type WorkshopExtra } from "./workshopsExtra";
+import { moreChats, moreQuiz } from "./workshopsMore";
 
 export interface PracticeChat {
   lines: Array<["them" | "me", string]>;
@@ -968,18 +969,19 @@ const sq: BaseCopy = {
 };
 
 /** Base copy + the extra exercises: discussion questions on the first chats, five more chats, the quiz. */
-function withExtra(base: BaseCopy, x: WorkshopExtra) {
+function withExtra(lang: Lang, base: BaseCopy, x: WorkshopExtra) {
   return {
     ...base,
     quizTitle: x.quizTitle,
     quizIntro: x.quizIntro,
     quizStart: x.quizStart,
-    quiz: x.quiz,
+    quiz: { ...x.quiz, items: [...x.quiz.items, ...moreQuiz(lang)] },
     classroom: {
       ...base.classroom,
       discussTitle: x.discussTitle,
       quizCta: x.quizCta,
-      chats: [...base.classroom.chats.map((chat, i) => ({ ...chat, discuss: x.discuss[i] ?? [] })), ...x.chats] as PracticeChat[],
+      choose: x.chooseChat,
+      chats: [...base.classroom.chats.map((chat, i) => ({ ...chat, discuss: x.discuss[i] ?? [] })), ...x.chats, ...moreChats(lang)] as PracticeChat[],
     },
   };
 }
@@ -989,5 +991,5 @@ export type WorkshopCopy = ReturnType<typeof withExtra>;
 const BASE: Record<Lang, BaseCopy> = { en, sr, hr, bs, cnr, mk, sq };
 
 export const WORKSHOPS = Object.fromEntries(
-  Object.entries(BASE).map(([lang, base]) => [lang, withExtra(base, WORKSHOP_EXTRA[lang as Lang])]),
+  Object.entries(BASE).map(([lang, base]) => [lang, withExtra(lang as Lang, base, WORKSHOP_EXTRA[lang as Lang])]),
 ) as Record<Lang, WorkshopCopy>;

@@ -106,7 +106,7 @@
 - [x] T051 [US6] `/[country]/[lang]/workshops`: three packages ("price on request"), free-for-children note, class exercise and materials links, request form → mailto, sponsor block; discreet link from the home screen
 - [x] T052 [P] [US6] `/workshops/class` — `ClassExercise.tsx`: projector-size chat, vote, answer with marks and explanations, next/restart
 - [x] T053 [P] [US6] `/workshops/print` — printable warning-signs sheet + exercise + country helplines; print styles hide Exit and the language switch
-- [x] T053a [US6] More exercises: 10 chats covering all 11 signs (incl. a harmless "trap"), questions for the class after each answer, true-or-false myths quiz (`/workshops/quiz`, `MythQuiz.tsx`); tests
+- [x] T053a [US6] More exercises: 30 chats covering all 11 signs (incl. a harmless "trap"), questions for the class after each answer, true-or-false myths quiz with 30 statements (`/workshops/quiz`, `MythQuiz.tsx`), numbered picker to jump (`JumpTo.tsx`); tests
 - [ ] T054 (Team) Set `NEXT_PUBLIC_WORKSHOP_EMAIL` on Vercel; decide prices
 - [ ] T055 **QA: S37–S40**
 

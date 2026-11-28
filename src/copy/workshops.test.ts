@@ -19,10 +19,10 @@ describe("class exercise chats (FR-027)", () => {
     for (const lang of LANGS) expect(WORKSHOPS[lang].packages).toHaveLength(3);
   });
 
-  it("has ten chats covering every warning sign, each with questions for the class", () => {
+  it("has thirty chats covering every warning sign, each with questions for the class", () => {
     for (const lang of LANGS) {
       const chats = WORKSHOPS[lang].classroom.chats;
-      expect(chats).toHaveLength(10);
+      expect(chats).toHaveLength(30);
       expect(new Set(chats.flatMap((c) => c.marks.map((m) => m.category))).size).toBe(11);
       for (const chat of chats) expect(chat.discuss?.length, lang).toBeGreaterThan(0);
     }
@@ -30,6 +30,8 @@ describe("class exercise chats (FR-027)", () => {
 
   it("has the same true-or-false quiz in every language", () => {
     const answers = WORKSHOPS.en.quiz.items.map((i) => i.answer);
+    expect(answers).toHaveLength(30);
+    expect(answers.filter(Boolean).length).toBeGreaterThan(5); // a fair mix of true and false
     for (const lang of LANGS) expect(WORKSHOPS[lang].quiz.items.map((i) => i.answer)).toEqual(answers);
   });
 });

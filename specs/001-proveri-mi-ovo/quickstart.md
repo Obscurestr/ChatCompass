@@ -58,7 +58,7 @@ Run on: Android Chrome, iPhone Safari, laptop Chrome. Log bugs as: *device – w
 | # | Steps | Expected |
 |---|---|---|
 | S37 | Home → "For schools and parents: workshops" | Three workshops, "price on request", note that the check for young people is free; Exit and language switch present |
-| S38 | Class exercise: vote on each of the 10 chats, then open the true-or-false quiz | Answer, highlighted phrases and explanations; correct/not quite; no network request to /api/analyze |
+| S38 | Class exercise: vote on several of the 30 chats (use the numbered picker), then the 30-statement true-or-false quiz | Answer, highlighted phrases and explanations; correct/not quite; no network request to /api/analyze |
 | S39 | Printable sheet → print preview | One clean sheet: signs, exercise, country helplines; no Exit pill or switch in print |
 | S40 | Request form → "Write the email" | Email app opens to the workshop address with the details; nothing stored; button hidden if no address is configured |
 
