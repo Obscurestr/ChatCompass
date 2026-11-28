@@ -10,6 +10,7 @@ import Doodle from "../../../../components/Doodle";
 import LocaleSwitch from "../../../../components/LocaleSwitch";
 import { WORKSHOP_EMAIL } from "../../../../config/app";
 import { WORKSHOPS } from "../../../../copy/workshops";
+import { WORKSHOP_PLUS } from "../../../../copy/workshopsPlus";
 import { useLocale } from "../../../../i18n/LocaleProvider";
 import { COUNTRY_INFO } from "../../../../i18n/locales";
 import { mailtoLink, requestMail } from "../../../../lib/workshopMail";
@@ -20,6 +21,7 @@ const input =
 export default function WorkshopsPage() {
   const { lang, country, href } = useLocale();
   const w = WORKSHOPS[lang];
+  const cards = WORKSHOP_PLUS[lang].cards;
   const [form, setForm] = useState({ org: "", city: "", package: w.packages[0].name, people: "", name: "", message: "" });
   const set = (key: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) =>
     setForm({ ...form, [key]: e.target.value });
@@ -89,6 +91,37 @@ export default function WorkshopsPage() {
           {w.quizStart}
         </Link>
       </section>
+
+      {/* More tools for the workshop: scenarios, lesson plan + certificate, parent slides, glossary. */}
+      <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+        {[
+          { key: "scenarios", card: cards.scenarios, path: "/workshops/scenarios" },
+          { key: "plan", card: cards.plan, path: "/workshops/plan", extra: { label: cards.plan.cta2, path: "/workshops/certificate" } },
+          { key: "parents", card: cards.parents, path: "/workshops/parents" },
+          { key: "glossary", card: cards.glossary, path: "/workshops/glossary" },
+        ].map(({ key, card, path, extra }) => (
+          <li key={key} className="flex flex-col rounded-sheet border-2 border-ink bg-paper p-5 text-center">
+            <h2 className="font-display text-[1.25rem] font-bold">{card.title}</h2>
+            <p className="mt-2 flex-1">{card.text}</p>
+            <div className="mt-4 flex flex-wrap justify-center gap-2">
+              <Link
+                href={href(path)}
+                className="inline-flex min-h-11 items-center rounded-full bg-ink px-5 font-display font-bold text-milk hover:bg-berry"
+              >
+                {card.cta}
+              </Link>
+              {extra && (
+                <Link
+                  href={href(extra.path)}
+                  className="inline-flex min-h-11 items-center rounded-full border-2 border-ink px-5 font-display font-bold btn-outline-hover"
+                >
+                  {extra.label}
+                </Link>
+              )}
+            </div>
+          </li>
+        ))}
+      </ul>
 
       <section className="mt-8 rounded-sheet border-2 border-ink/15 bg-paper p-5 text-center" aria-labelledby="materials">
         <h2 id="materials" className="text-section">

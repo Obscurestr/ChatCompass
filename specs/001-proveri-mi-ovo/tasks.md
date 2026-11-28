@@ -107,6 +107,10 @@
 - [x] T052 [P] [US6] `/workshops/class` — `ClassExercise.tsx`: projector-size chat, vote, answer with marks and explanations, next/restart
 - [x] T053 [P] [US6] `/workshops/print` — printable warning-signs sheet + exercise + country helplines; print styles hide Exit and the language switch
 - [x] T053a [US6] More exercises: 30 chats covering all 11 signs (incl. a harmless "trap"), questions for the class after each answer, true-or-false myths quiz with 30 statements (`/workshops/quiz`, `MythQuiz.tsx`), numbered picker to jump (`JumpTo.tsx`); tests
+- [x] T056 [US6] Scenarios "What would you do?" (`/workshops/scenarios`, `Scenarios.tsx`): 3 stories × 3 decisions, outcome per choice, takeaway
+- [x] T057 [US6] Lesson plan (`/workshops/plan`) and certificate (`/workshops/certificate`), printable; the name is never stored
+- [x] T058 [US6] Parent-meeting slides (`/workshops/parents`, `ParentSlides.tsx`): keyboard and buttons, full screen, country helplines
+- [x] T059 [P] [US6] Class exercise: "find the signs" mode, ages 10–12 filter, full screen; glossary page (`/workshops/glossary`)
 - [ ] T054 (Team) Set `NEXT_PUBLIC_WORKSHOP_EMAIL` on Vercel; decide prices
 - [ ] T055 **QA: S37–S40**
 

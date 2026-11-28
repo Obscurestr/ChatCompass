@@ -59,6 +59,10 @@ Run on: Android Chrome, iPhone Safari, laptop Chrome. Log bugs as: *device – w
 |---|---|---|
 | S37 | Home → "For schools and parents: workshops" | Three workshops, "price on request", note that the check for young people is free; Exit and language switch present |
 | S38 | Class exercise: vote on several of the 30 chats (use the numbered picker), then the 30-statement true-or-false quiz | Answer, highlighted phrases and explanations; correct/not quite; no network request to /api/analyze |
+| S38a | Scenarios: play one story, pick each kind of choice | Outcome colour and text match (good / not bad / risky), takeaway at the end |
+| S38b | Class exercise: "Find the signs" on, tap words, vote; then "Ages 10–12" | Found/missed count; no chats with photo requests or threats in the younger set |
+| S38c | Parent slides: arrows, Full screen, last slide | Country helplines on the "where to report" slide; Exit still works |
+| S38d | Certificate: type a name, print preview; reload | Name on the print; gone after reload (not stored) |
 | S39 | Printable sheet → print preview | One clean sheet: signs, exercise, country helplines; no Exit pill or switch in print |
 | S40 | Request form → "Write the email" | Email app opens to the workshop address with the details; nothing stored; button hidden if no address is configured |
 

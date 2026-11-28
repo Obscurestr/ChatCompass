@@ -12,7 +12,7 @@ export default function QuizPage() {
   const { lang, href } = useLocale();
   const w = WORKSHOPS[lang];
   return (
-    <main className="mx-auto max-w-[760px] px-5 py-16">
+    <main className="mx-auto max-w-[760px] px-5 pt-20 pb-16">
       <LocaleSwitch />
       <h1 className="text-center text-headline">{w.quiz.title}</h1>
       <p className="mx-auto mt-2 text-center text-ink-muted">{w.quiz.intro}</p>
