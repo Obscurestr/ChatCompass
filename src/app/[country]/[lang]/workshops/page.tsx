@@ -123,19 +123,6 @@ export default function WorkshopsPage() {
         ))}
       </ul>
 
-      <section className="mt-8 rounded-sheet border-2 border-ink/15 bg-paper p-5 text-center" aria-labelledby="materials">
-        <h2 id="materials" className="text-section">
-          {w.materialsTitle}
-        </h2>
-        <p className="mx-auto mt-2">{w.materialsIntro}</p>
-        <Link
-          href={href("/workshops/print")}
-          className="mt-4 inline-flex min-h-11 items-center rounded-full border-2 border-ink px-6 font-display font-bold btn-outline-hover"
-        >
-          {w.materialsOpen}
-        </Link>
-      </section>
-
       {WORKSHOP_EMAIL && (
         <>
           <section className="mt-12" aria-labelledby="inquiry">
