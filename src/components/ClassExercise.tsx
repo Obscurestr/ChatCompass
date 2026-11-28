@@ -4,6 +4,7 @@
 // then the answer with the warning signs marked in the chat and explained.
 // Runs entirely on the device: no AI call, nothing sent or stored.
 
+import Link from "next/link";
 import { useState } from "react";
 import { shortSources } from "../config/sources";
 import { WORKSHOPS, type PracticeChat } from "../copy/workshops";
@@ -37,7 +38,7 @@ function Line({ text, chat, revealed, markClass }: { text: string; chat: Practic
 }
 
 export default function ClassExercise() {
-  const { copy, lang } = useLocale();
+  const { copy, lang, href } = useLocale();
   const c = WORKSHOPS[lang].classroom;
   const [index, setIndex] = useState(0);
   const [vote, setVote] = useState<Risk | null>(null);
@@ -47,13 +48,20 @@ export default function ClassExercise() {
     return (
       <div className="rounded-sheet border-2 border-ink bg-paper p-6 text-center">
         <p className="font-display text-section font-bold">{c.done}</p>
+        <Link
+          href={href("/workshops/quiz")}
+          className="mt-6 inline-flex min-h-11 items-center rounded-full bg-ink px-6 font-display font-bold text-milk hover:bg-berry"
+        >
+          {c.quizCta}
+        </Link>
+        <br />
         <button
           type="button"
           onClick={() => {
             setIndex(0);
             setVote(null);
           }}
-          className="mt-6 inline-flex min-h-11 items-center rounded-full bg-ink px-6 font-display font-bold text-milk hover:bg-berry"
+          className="mt-3 inline-flex min-h-11 items-center rounded-full border-2 border-ink px-6 font-display font-bold btn-outline-hover"
         >
           {c.restart}
         </button>
@@ -111,7 +119,7 @@ export default function ClassExercise() {
       {revealed && (
         <section aria-live="polite" className="mt-6 rounded-sheet bg-blush p-5">
           <p className="font-display text-section font-bold">
-            {vote === chat.risk ? c.correct : c.notQuite} {c.answerIs} {c.votes[chat.risk]}
+            {vote === chat.risk ? c.correct : `${c.notQuite} ${c.answerIs} ${c.votes[chat.risk]}`}
           </p>
           {categories.length === 0 ? (
             <p className="mt-2">{c.noSigns}</p>
@@ -130,6 +138,16 @@ export default function ClassExercise() {
                 ))}
               </ul>
             </>
+          )}
+          {chat.discuss && chat.discuss.length > 0 && (
+            <div className="mt-5 rounded-[14px] bg-paper p-4">
+              <p className="label-doodle">{c.discussTitle}</p>
+              <ul className="mt-2 list-disc space-y-1 pl-5 font-bold">
+                {chat.discuss.map((q) => (
+                  <li key={q}>{q}</li>
+                ))}
+              </ul>
+            </div>
           )}
           <div className="mt-5 text-center">
             <button

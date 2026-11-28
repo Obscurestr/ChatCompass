@@ -131,6 +131,7 @@ A teacher, school psychologist, parent or organisation sees the workshops on off
 - **FR-025**: The safety floor (FR-006), the "never safe" rule (FR-010) and screenshot reading (FR-018) MUST work for every supported language (Serbian Cyrillic included); screenshots are read with the OCR model of the chosen language.
 - **FR-026** (P2): The system SHOULD offer a workshops section for schools, organisations and parents, linked discreetly from the home screen and never shown inside a check; the check, guides and help stay free with no ads or paywall (constitution VIII).
 - **FR-027** (P2): The workshops section SHOULD include a projector-friendly class exercise with made-up chats in every UI language (vote → answer with highlighted phrases and explanations), running entirely on the device.
+- **FR-027a** (P2): After each answer the class exercise SHOULD show questions for a class discussion, and the section SHOULD offer a true-or-false quiz on common myths (same content in every UI language).
 - **FR-028** (P2): The workshops section SHOULD offer a free printable warning-signs sheet with an exercise and the country's helplines.
 - **FR-029** (P2): Workshop requests and sponsorship offers MUST go through the visitor's own email app (mailto) to the address in `NEXT_PUBLIC_WORKSHOP_EMAIL`; the app stores and sends nothing. Without an address the request button is hidden.
 - **FR-017**: The system SHOULD offer a demo fallback (pre-recorded results for the sample set) when the AI service is unavailable, enabled only by env flag.

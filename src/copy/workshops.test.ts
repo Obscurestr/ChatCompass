@@ -18,4 +18,18 @@ describe("class exercise chats (FR-027)", () => {
   it("offers the same three workshops in every language", () => {
     for (const lang of LANGS) expect(WORKSHOPS[lang].packages).toHaveLength(3);
   });
+
+  it("has ten chats covering every warning sign, each with questions for the class", () => {
+    for (const lang of LANGS) {
+      const chats = WORKSHOPS[lang].classroom.chats;
+      expect(chats).toHaveLength(10);
+      expect(new Set(chats.flatMap((c) => c.marks.map((m) => m.category))).size).toBe(11);
+      for (const chat of chats) expect(chat.discuss?.length, lang).toBeGreaterThan(0);
+    }
+  });
+
+  it("has the same true-or-false quiz in every language", () => {
+    const answers = WORKSHOPS.en.quiz.items.map((i) => i.answer);
+    for (const lang of LANGS) expect(WORKSHOPS[lang].quiz.items.map((i) => i.answer)).toEqual(answers);
+  });
 });

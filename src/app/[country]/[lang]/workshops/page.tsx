@@ -77,6 +77,19 @@ export default function WorkshopsPage() {
         </Link>
       </section>
 
+      <section className="mt-8 rounded-sheet bg-marker-mint/70 p-5 text-center" aria-labelledby="quiz">
+        <h2 id="quiz" className="text-section">
+          {w.quizTitle}
+        </h2>
+        <p className="mx-auto mt-2">{w.quizIntro}</p>
+        <Link
+          href={href("/workshops/quiz")}
+          className="mt-4 inline-flex min-h-11 items-center rounded-full bg-ink px-6 font-display font-bold text-milk hover:bg-berry"
+        >
+          {w.quizStart}
+        </Link>
+      </section>
+
       <section className="mt-8 rounded-sheet border-2 border-ink/15 bg-paper p-5 text-center" aria-labelledby="materials">
         <h2 id="materials" className="text-section">
           {w.materialsTitle}

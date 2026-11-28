@@ -5,11 +5,14 @@
 
 import type { Lang } from "../i18n/locales";
 import type { SignCategory } from "../lib/schema";
+import { WORKSHOP_EXTRA, type WorkshopExtra } from "./workshopsExtra";
 
 export interface PracticeChat {
   lines: Array<["them" | "me", string]>;
   risk: "low" | "watch" | "high";
   marks: Array<{ quote: string; category: SignCategory }>;
+  /** Questions for the class discussion after the answer. */
+  discuss?: string[];
 }
 
 const en = {
@@ -167,9 +170,9 @@ const en = {
   },
 };
 
-export type WorkshopCopy = typeof en;
+type BaseCopy = typeof en;
 
-const sr: WorkshopCopy = {
+const sr: BaseCopy = {
   link: "Za škole i roditelje: radionice",
   title: "Radionice",
   intro:
@@ -324,7 +327,7 @@ const sr: WorkshopCopy = {
   },
 };
 
-const hr: WorkshopCopy = {
+const hr: BaseCopy = {
   link: "Za škole i roditelje: radionice",
   title: "Radionice",
   intro:
@@ -479,7 +482,7 @@ const hr: WorkshopCopy = {
   },
 };
 
-const bs: WorkshopCopy = {
+const bs: BaseCopy = {
   link: "Za škole i roditelje: radionice",
   title: "Radionice",
   intro:
@@ -635,7 +638,7 @@ const bs: WorkshopCopy = {
 };
 
 // Montenegrin: Bosnian wording, with the few words that differ.
-const cnr: WorkshopCopy = {
+const cnr: BaseCopy = {
   ...bs,
   classroom: {
     ...bs.classroom,
@@ -654,7 +657,7 @@ const cnr: WorkshopCopy = {
   },
 };
 
-const mk: WorkshopCopy = {
+const mk: BaseCopy = {
   link: "За училишта и родители: работилници",
   title: "Работилници",
   intro:
@@ -809,7 +812,7 @@ const mk: WorkshopCopy = {
   },
 };
 
-const sq: WorkshopCopy = {
+const sq: BaseCopy = {
   link: "Për shkollat dhe prindërit: punëtori",
   title: "Punëtori",
   intro:
@@ -964,4 +967,27 @@ const sq: WorkshopCopy = {
   },
 };
 
-export const WORKSHOPS: Record<Lang, WorkshopCopy> = { en, sr, hr, bs, cnr, mk, sq };
+/** Base copy + the extra exercises: discussion questions on the first chats, five more chats, the quiz. */
+function withExtra(base: BaseCopy, x: WorkshopExtra) {
+  return {
+    ...base,
+    quizTitle: x.quizTitle,
+    quizIntro: x.quizIntro,
+    quizStart: x.quizStart,
+    quiz: x.quiz,
+    classroom: {
+      ...base.classroom,
+      discussTitle: x.discussTitle,
+      quizCta: x.quizCta,
+      chats: [...base.classroom.chats.map((chat, i) => ({ ...chat, discuss: x.discuss[i] ?? [] })), ...x.chats] as PracticeChat[],
+    },
+  };
+}
+
+export type WorkshopCopy = ReturnType<typeof withExtra>;
+
+const BASE: Record<Lang, BaseCopy> = { en, sr, hr, bs, cnr, mk, sq };
+
+export const WORKSHOPS = Object.fromEntries(
+  Object.entries(BASE).map(([lang, base]) => [lang, withExtra(base, WORKSHOP_EXTRA[lang as Lang])]),
+) as Record<Lang, WorkshopCopy>;
