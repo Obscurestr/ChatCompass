@@ -23,6 +23,7 @@ const en = {
     "We run interactive workshops that help young people, parents and teachers recognise online grooming and know what to do. Workshops keep the app free for children.",
   freeNote: "The check for young people is free, and always will be.",
   packagesTitle: "What we offer",
+  packagesLead: "We run workshops for these groups:",
   priceOnRequest: "Price on request",
   packages: [
     {
@@ -180,6 +181,7 @@ const sr: BaseCopy = {
     "Držimo interaktivne radionice koje pomažu mladima, roditeljima i nastavnicima da prepoznaju grooming na internetu i znaju šta da rade. Zahvaljujući radionicama aplikacija ostaje besplatna za decu.",
   freeNote: "Provera za mlade je besplatna i uvek će biti.",
   packagesTitle: "Šta nudimo",
+  packagesLead: "Držimo radionice za ove grupe:",
   priceOnRequest: "Cena na upit",
   packages: [
     {
@@ -335,6 +337,7 @@ const hr: BaseCopy = {
     "Održavamo interaktivne radionice koje pomažu mladima, roditeljima i nastavnicima prepoznati grooming na internetu i znati što učiniti. Zahvaljujući radionicama aplikacija ostaje besplatna za djecu.",
   freeNote: "Provjera za mlade je besplatna i uvijek će biti.",
   packagesTitle: "Što nudimo",
+  packagesLead: "Održavamo radionice za ove skupine:",
   priceOnRequest: "Cijena na upit",
   packages: [
     {
@@ -490,6 +493,7 @@ const bs: BaseCopy = {
     "Održavamo interaktivne radionice koje pomažu mladima, roditeljima i nastavnicima da prepoznaju grooming na internetu i znaju šta da rade. Zahvaljujući radionicama aplikacija ostaje besplatna za djecu.",
   freeNote: "Provjera za mlade je besplatna i uvijek će biti.",
   packagesTitle: "Šta nudimo",
+  packagesLead: "Održavamo radionice za ove grupe:",
   priceOnRequest: "Cijena na upit",
   packages: [
     {
@@ -665,6 +669,7 @@ const mk: BaseCopy = {
     "Држиме интерактивни работилници што им помагаат на младите, родителите и наставниците да го препознаат грумингот на интернет и да знаат што да прават. Благодарение на работилниците апликацијата останува бесплатна за децата.",
   freeNote: "Проверката за младите е бесплатна и секогаш ќе биде.",
   packagesTitle: "Што нудиме",
+  packagesLead: "Држиме работилници за овие групи:",
   priceOnRequest: "Цена на барање",
   packages: [
     {
@@ -820,6 +825,7 @@ const sq: BaseCopy = {
     "Mbajmë punëtori interaktive që i ndihmojnë të rinjtë, prindërit dhe mësuesit ta njohin grooming-un në internet dhe të dinë çfarë të bëjnë. Falë punëtorive aplikacioni mbetet falas për fëmijët.",
   freeNote: "Kontrolli për të rinjtë është falas dhe do të jetë gjithmonë.",
   packagesTitle: "Çfarë ofrojmë",
+  packagesLead: "Mbajmë punëtori për këto grupe:",
   priceOnRequest: "Çmimi sipas kërkesës",
   packages: [
     {

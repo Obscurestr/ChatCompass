@@ -48,19 +48,11 @@ export default function WorkshopsPage() {
         <h2 id="packages" className="text-center text-section">
           {w.packagesTitle}
         </h2>
-        <ul className="mt-5 space-y-4">
+        <p className="mx-auto mt-3 text-center">{w.packagesLead}</p>
+        <ul className="mt-4 flex flex-wrap justify-center gap-2">
           {w.packages.map((p) => (
-            <li key={p.name} className="rounded-sheet border-2 border-ink bg-paper p-5">
-              <h3 className="font-display text-[1.25rem] font-bold">{p.name}</h3>
-              <p className="mt-1 text-small text-ink-muted">
-                {p.audience} · {p.duration}
-              </p>
-              <ul className="mt-3 list-disc space-y-1 pl-5">
-                {p.points.map((point) => (
-                  <li key={point}>{point}</li>
-                ))}
-              </ul>
-              <p className="label-doodle mt-4">{w.priceOnRequest}</p>
+            <li key={p.name} className="rounded-full border-2 border-ink bg-paper px-5 py-2 font-display font-bold">
+              {p.name}
             </li>
           ))}
         </ul>
