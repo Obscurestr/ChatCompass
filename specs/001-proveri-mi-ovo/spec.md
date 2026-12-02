@@ -118,7 +118,7 @@ A teacher, school psychologist, parent or organisation sees the workshops on off
 - **FR-011**: The system MUST be installable as a PWA with a configurable neutral name and icon.
 - **FR-012** (P2): The system SHOULD provide the identity-check checklist.
 - **FR-013** (P3): The system MAY provide the warning-signs guide.
-- **FR-014**: The home screen MUST state in one line that the text goes to an AI service only for this check and is not saved.
+- **FR-014**: The home screen MUST state that the text goes to an AI service only for this check, that we don't keep it, and that the AI service deletes it within 30 days without training on it (Anthropic API terms, research.md).
 - **FR-015**: The input MUST disable autocomplete and browser spell-check.
 - **FR-016**: The Help page MUST honestly explain that quick exit hides the screen but the visit can stay in browser history, and suggest using a private/incognito tab.
 - **FR-018**: The system MUST let her add up to 5 screenshots that are read into text on the device (OCR in the browser). The image MUST never be uploaded, sent to the AI, stored or cached; the extracted text is kept in memory (not put into the input), shown as "N screenshots ready" with a Remove option, sent together with any typed text on Check, and masked like any other text. She sees the text on the result screen. When the screenshot is a two-sided chat, each message is labelled by position: left bubbles "Them:", right bubbles "Me:"; white-on-dark bubbles and dark mode are read too.

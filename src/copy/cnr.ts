@@ -41,6 +41,6 @@ export const cnr: Copy = {
   },
   error: {
     ...bs.error,
-    generic: "Ovaj put nijesmo mogli da pročitamo poruke. Tvoj tekst nije nigdje sačuvan.",
+    generic: "Ovaj put nijesmo mogli da pročitamo poruke. Mi tvoj tekst nijesmo sačuvali.",
   },
 };

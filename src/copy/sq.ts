@@ -27,7 +27,7 @@ export const sq: Copy = {
       failed: "Leximi i pamjes së ekranit nuk funksionoi këtë herë. Mund të ngjitësh mesazhet në vend të saj.",
       tooMany: "Mund të shtosh deri në 5 pamje ekrani njëherësh.",
     },
-    disclosure: "Teksti yt shkon te një shërbim AI vetëm për këtë kontroll. Nuk e ruajmë.",
+    disclosure: "Teksti yt shkon te një shërbim AI vetëm për këtë kontroll. Ne nuk e ruajmë, dhe shërbimi AI e fshin brenda 30 ditëve pa e përdorur për trajnim.",
     tooShort: "Ngjit disa mesazhe ose shkruaj disa fjali për atë që po ndodh.",
     tooLong: "Është shumë tekst. Ngjit vetëm mesazhet e fundit ose pjesën që të shqetëson më shumë.",
     counter: (n: number) => `${num(n)} / ${num(MAX_CHARS)}`,
@@ -201,7 +201,7 @@ export const sq: Copy = {
 
   error: {
     title: "Kontrolli nuk u krye",
-    generic: "Këtë herë nuk arritëm t'i lexojmë mesazhet. Teksti yt nuk u ruajt askund.",
+    generic: "Këtë herë nuk arritëm t'i lexojmë mesazhet. Ne nuk e ruajtëm tekstin tënd.",
     offline: "Duket se nuk je në internet. Kontrollo lidhjen dhe provo përsëri.",
     rateLimited: "Pati shumë kontrolle në pak kohë. Prit disa minuta dhe provo përsëri.",
     retry: "Provo përsëri",

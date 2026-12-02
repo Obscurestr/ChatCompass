@@ -145,7 +145,7 @@ const en = {
       { time: "15–25 min", title: "What would you do?", text: "Play one story. At each step, ask two or three students to explain their choice before you reveal the outcome." },
       { time: "25–33 min", title: "True or false", text: "Pick 6–8 statements from the quiz. Spend most time on the ones that surprise the class." },
       { time: "33–40 min", title: "Where to get help", text: "Show the helplines for your country and the ready-made messages for telling an adult." },
-      { time: "40–45 min", title: "Wrap-up", text: "Each student names one warning sign and one person they could talk to. Hand out the printable sheet." },
+      { time: "40–45 min", title: "Wrap-up", text: "Each student names one warning sign and one person they could talk to." },
     ],
     tipsTitle: "For the teacher",
     tips: [
@@ -154,7 +154,7 @@ const en = {
       "Keep the tone calm: no scary stories and no blame.",
       "Mixed groups work well. Remind the class that boys are targeted too.",
     ],
-    materials: "You need: a projector or large screen, this app, and the printable sheet.",
+    materials: "You need: a projector or a large screen and this app.",
     print: "Print",
   },
 
@@ -185,7 +185,7 @@ const en = {
       home: { title: "What you might notice at home", points: ["More secretive with the phone, hiding the screen", "New gifts, credits or money from an unclear source", "Mood changes after being online", "A new \"friend\" you never get to meet"] },
       talk: { title: "How to talk about it", points: ["Stay calm and thank them for telling you", "Don't blame, and don't take the phone away as a punishment", "Ask open questions: \"What happened? How did it feel?\"", "Save the evidence. Don't forward sexual images, not even as proof"] },
       report: { title: "Where to get help", text: "Call the helpline or the police. Save screenshots first." },
-      app: { title: "ChatCompass", text: "Young people can check a chat for free and anonymously. Nothing is stored.", url: "chatcompass.vercel.app" },
+      app: { title: "ChatCompass", text: "Young people can check a chat for free and anonymously. We don't keep the chats.", url: "chatcompass.vercel.app" },
     },
   },
 
@@ -345,7 +345,7 @@ const sr: WorkshopPlus = {
       { time: "15–25 min", title: "Šta je najbolje uraditi?", text: "Prođite jednu priču. U svakom koraku zamolite dvoje ili troje učenika da objasne izbor pre nego što otkrijete ishod." },
       { time: "25–33 min", title: "Tačno ili netačno", text: "Izaberite 6–8 tvrdnji iz kviza. Najviše vremena posvetite onima koje iznenade odeljenje." },
       { time: "33–40 min", title: "Gde potražiti pomoć", text: "Pokažite linije za pomoć u vašoj zemlji i gotove poruke kojima se može reći odrasloj osobi." },
-      { time: "40–45 min", title: "Završetak", text: "Svaki učenik navodi jedan znak upozorenja i jednu osobu kojoj može da se obrati. Podelite list za štampu." },
+      { time: "40–45 min", title: "Završetak", text: "Svaki učenik navodi jedan znak upozorenja i jednu osobu kojoj može da se obrati." },
     ],
     tipsTitle: "Za nastavnika",
     tips: [
@@ -354,7 +354,7 @@ const sr: WorkshopPlus = {
       "Držite miran ton: bez strašnih priča i bez krivice.",
       "Mešovite grupe dobro funkcionišu. Podsetite odeljenje da su i momci mete.",
     ],
-    materials: "Potrebno je: projektor ili veliki ekran, ova aplikacija i list za štampu.",
+    materials: "Potrebno je: projektor ili veliki ekran i ova aplikacija.",
     print: "Odštampaj",
   },
   certificate: {
@@ -383,7 +383,7 @@ const sr: WorkshopPlus = {
       home: { title: "Šta možete primetiti kod kuće", points: ["Više skrivanja telefona i ekrana", "Novi pokloni, krediti ili novac nejasnog porekla", "Promene raspoloženja posle korišćenja interneta", "Novi „prijatelj“ koga nikad ne upoznate"] },
       talk: { title: "Kako razgovarati o tome", points: ["Ostanite mirni i zahvalite detetu što vam je reklo", "Ne okrivljujte i ne oduzimajte telefon kao kaznu", "Postavljajte otvorena pitanja: „Šta se desilo? Kako ti je bilo?“", "Sačuvajte dokaze. Ne prosleđujte seksualne slike, čak ni kao dokaz"] },
       report: { title: "Gde potražiti pomoć", text: "Pozovite liniju za pomoć ili policiju. Prvo sačuvajte skrinšotove." },
-      app: { title: "ChatCompass", text: "Mladi mogu besplatno i anonimno da provere čet. Ništa se ne čuva.", url: "chatcompass.vercel.app" },
+      app: { title: "ChatCompass", text: "Mladi mogu besplatno i anonimno da provere čet. Mi ne čuvamo četove.", url: "chatcompass.vercel.app" },
     },
   },
   glossary: {
@@ -538,7 +538,7 @@ const hr: WorkshopPlus = {
       { time: "15–25 min", title: "Što je najbolje napraviti?", text: "Prođite jednu priču. U svakom koraku zamolite dvoje ili troje učenika da objasne izbor prije nego što otkrijete ishod." },
       { time: "25–33 min", title: "Točno ili netočno", text: "Odaberite 6–8 tvrdnji iz kviza. Najviše vremena posvetite onima koje iznenade razred." },
       { time: "33–40 min", title: "Gdje potražiti pomoć", text: "Pokažite linije za pomoć u vašoj zemlji i gotove poruke kojima se može reći odrasloj osobi." },
-      { time: "40–45 min", title: "Završetak", text: "Svaki učenik navodi jedan znak upozorenja i jednu osobu kojoj se može obratiti. Podijelite list za ispis." },
+      { time: "40–45 min", title: "Završetak", text: "Svaki učenik navodi jedan znak upozorenja i jednu osobu kojoj se može obratiti." },
     ],
     tipsTitle: "Za nastavnika",
     tips: [
@@ -547,7 +547,7 @@ const hr: WorkshopPlus = {
       "Držite miran ton: bez strašnih priča i bez krivnje.",
       "Mješovite grupe dobro funkcioniraju. Podsjetite razred da su i dečki mete.",
     ],
-    materials: "Potrebno je: projektor ili veliki zaslon, ova aplikacija i list za ispis.",
+    materials: "Potrebno je: projektor ili veliki zaslon i ova aplikacija.",
     print: "Ispiši",
   },
   certificate: {
@@ -576,7 +576,7 @@ const hr: WorkshopPlus = {
       home: { title: "Što možete primijetiti kod kuće", points: ["Više skrivanja mobitela i zaslona", "Novi pokloni, krediti ili novac nejasnog podrijetla", "Promjene raspoloženja nakon korištenja interneta", "Novi „prijatelj“ kojeg nikad ne upoznate"] },
       talk: { title: "Kako razgovarati o tome", points: ["Ostanite mirni i zahvalite djetetu što vam je reklo", "Ne okrivljujte i ne oduzimajte mobitel kao kaznu", "Postavljajte otvorena pitanja: „Što se dogodilo? Kako ti je bilo?“", "Spremite dokaze. Ne prosljeđujte seksualne slike, čak ni kao dokaz"] },
       report: { title: "Gdje potražiti pomoć", text: "Nazovite liniju za pomoć ili policiju. Prvo spremite snimke zaslona." },
-      app: { title: "ChatCompass", text: "Mladi mogu besplatno i anonimno provjeriti chat. Ništa se ne sprema.", url: "chatcompass.vercel.app" },
+      app: { title: "ChatCompass", text: "Mladi mogu besplatno i anonimno provjeriti chat. Mi ne spremamo chatove.", url: "chatcompass.vercel.app" },
     },
   },
   glossary: {
@@ -731,7 +731,7 @@ const bs: WorkshopPlus = {
       { time: "15–25 min", title: "Šta je najbolje uraditi?", text: "Prođite jednu priču. U svakom koraku zamolite dvoje ili troje učenika da objasne izbor prije nego što otkrijete ishod." },
       { time: "25–33 min", title: "Tačno ili netačno", text: "Izaberite 6–8 tvrdnji iz kviza. Najviše vremena posvetite onima koje iznenade odjeljenje." },
       { time: "33–40 min", title: "Gdje potražiti pomoć", text: "Pokažite linije za pomoć u vašoj zemlji i gotove poruke kojima se može reći odrasloj osobi." },
-      { time: "40–45 min", title: "Završetak", text: "Svaki učenik navodi jedan znak upozorenja i jednu osobu kojoj se može obratiti. Podijelite list za štampu." },
+      { time: "40–45 min", title: "Završetak", text: "Svaki učenik navodi jedan znak upozorenja i jednu osobu kojoj se može obratiti." },
     ],
     tipsTitle: "Za nastavnika",
     tips: [
@@ -740,7 +740,7 @@ const bs: WorkshopPlus = {
       "Držite miran ton: bez strašnih priča i bez krivice.",
       "Mješovite grupe dobro funkcionišu. Podsjetite odjeljenje da su i momci mete.",
     ],
-    materials: "Potrebno je: projektor ili veliki ekran, ova aplikacija i list za štampu.",
+    materials: "Potrebno je: projektor ili veliki ekran i ova aplikacija.",
     print: "Štampaj",
   },
   certificate: {
@@ -769,7 +769,7 @@ const bs: WorkshopPlus = {
       home: { title: "Šta možete primijetiti kod kuće", points: ["Više skrivanja telefona i ekrana", "Novi pokloni, krediti ili novac nejasnog porijekla", "Promjene raspoloženja nakon korištenja interneta", "Novi „prijatelj“ kojeg nikad ne upoznate"] },
       talk: { title: "Kako razgovarati o tome", points: ["Ostanite mirni i zahvalite djetetu što vam je reklo", "Ne okrivljujte i ne oduzimajte telefon kao kaznu", "Postavljajte otvorena pitanja: „Šta se desilo? Kako ti je bilo?“", "Sačuvajte dokaze. Ne prosljeđujte seksualne slike, čak ni kao dokaz"] },
       report: { title: "Gdje potražiti pomoć", text: "Pozovite liniju za pomoć ili policiju. Prvo sačuvajte snimke ekrana." },
-      app: { title: "ChatCompass", text: "Mladi mogu besplatno i anonimno provjeriti chat. Ništa se ne čuva.", url: "chatcompass.vercel.app" },
+      app: { title: "ChatCompass", text: "Mladi mogu besplatno i anonimno provjeriti chat. Mi ne čuvamo chatove.", url: "chatcompass.vercel.app" },
     },
   },
   glossary: {
@@ -924,7 +924,7 @@ const mk: WorkshopPlus = {
       { time: "15–25 мин", title: "Што е најдобро да се направи?", text: "Поминете една приказна. Во секој чекор замолете двајца или тројца ученици да го објаснат изборот пред да го откриете исходот." },
       { time: "25–33 мин", title: "Точно или неточно", text: "Изберете 6–8 тврдења од квизот. Најмногу време посветете им на оние што ја изненадуваат паралелката." },
       { time: "33–40 мин", title: "Каде да се побара помош", text: "Покажете ги линиите за помош во вашата земја и готовите пораки за разговор со возрасен." },
-      { time: "40–45 мин", title: "Завршување", text: "Секој ученик именува еден знак за предупредување и една личност на која може да ѝ се обрати. Поделете го листот за печатење." },
+      { time: "40–45 мин", title: "Завршување", text: "Секој ученик именува еден знак за предупредување и една личност на која може да ѝ се обрати." },
     ],
     tipsTitle: "За наставникот",
     tips: [
@@ -933,7 +933,7 @@ const mk: WorkshopPlus = {
       "Држете мирен тон: без страшни приказни и без обвинување.",
       "Мешаните групи работат добро. Потсетете ја паралелката дека и момчињата се мети.",
     ],
-    materials: "Потребно е: проектор или голем екран, оваа апликација и листот за печатење.",
+    materials: "Потребно е: проектор или голем екран и оваа апликација.",
     print: "Печати",
   },
   certificate: {
@@ -962,7 +962,7 @@ const mk: WorkshopPlus = {
       home: { title: "Што може да забележите дома", points: ["Повеќе криење на телефонот и екранот", "Нови подароци, кредити или пари од нејасен извор", "Промени во расположението по користење интернет", "Нов „пријател“ што никогаш не го запознавате"] },
       talk: { title: "Како да разговарате за тоа", points: ["Останете мирни и заблагодарете му на детето што ви кажало", "Не обвинувајте и не го одземајте телефонот како казна", "Поставувајте отворени прашања: „Што се случи? Како ти беше?“", "Зачувајте докази. Не препраќајте сексуални слики, дури ни како доказ"] },
       report: { title: "Каде да се побара помош", text: "Јавете се на линијата за помош или во полиција. Прво зачувајте скриншоти." },
-      app: { title: "ChatCompass", text: "Младите можат бесплатно и анонимно да проверат чет. Ништо не се чува.", url: "chatcompass.vercel.app" },
+      app: { title: "ChatCompass", text: "Младите можат бесплатно и анонимно да проверат чет. Ние не ги чуваме четовите.", url: "chatcompass.vercel.app" },
     },
   },
   glossary: {
@@ -1117,7 +1117,7 @@ const sq: WorkshopPlus = {
       { time: "15–25 min", title: "Çfarë është më mirë të bësh?", text: "Kaloni një histori. Në çdo hap kërkojuni dy ose tre nxënësve të shpjegojnë zgjedhjen para se të zbuloni përfundimin." },
       { time: "25–33 min", title: "E vërtetë apo e gabuar", text: "Zgjidhni 6–8 pohime nga kuizi. Kushtojuni më shumë kohë atyre që e habisin klasën." },
       { time: "33–40 min", title: "Ku të kërkohet ndihmë", text: "Tregoni linjat e ndihmës në vendin tuaj dhe mesazhet e gatshme për t'i treguar një të rrituri." },
-      { time: "40–45 min", title: "Mbyllja", text: "Çdo nxënës përmend një shenjë paralajmëruese dhe një person me të cilin mund të flasë. Shpërndani fletën për printim." },
+      { time: "40–45 min", title: "Mbyllja", text: "Çdo nxënës përmend një shenjë paralajmëruese dhe një person me të cilin mund të flasë." },
     ],
     tipsTitle: "Për mësuesin",
     tips: [
@@ -1126,7 +1126,7 @@ const sq: WorkshopPlus = {
       "Mbani një ton të qetë: pa histori të frikshme dhe pa fajësim.",
       "Grupet e përziera funksionojnë mirë. Kujtojini klasës se edhe djemtë janë shënjestër.",
     ],
-    materials: "Nevojiten: projektor ose ekran i madh, ky aplikacion dhe fleta për printim.",
+    materials: "Nevojiten: projektor ose ekran i madh dhe ky aplikacion.",
     print: "Printo",
   },
   certificate: {
@@ -1155,7 +1155,7 @@ const sq: WorkshopPlus = {
       home: { title: "Çfarë mund të vini re në shtëpi", points: ["Më shumë fshehje e telefonit dhe e ekranit", "Dhurata, kredite ose para të reja me burim të paqartë", "Ndryshime në humor pas përdorimit të internetit", "Një „mik“ i ri që nuk e takoni kurrë"] },
       talk: { title: "Si të flisni për këtë", points: ["Qëndroni të qetë dhe falënderojeni fëmijën që ju tregoi", "Mos fajësoni dhe mos ia merrni telefonin si ndëshkim", "Bëni pyetje të hapura: „Çfarë ndodhi? Si u ndjeve?“", "Ruani provat. Mos i përcillni fotot seksuale, as si provë"] },
       report: { title: "Ku të kërkohet ndihmë", text: "Telefononi linjën e ndihmës ose policinë. Fillimisht ruani pamjet e ekranit." },
-      app: { title: "ChatCompass", text: "Të rinjtë mund të kontrollojnë një bisedë falas dhe në mënyrë anonime. Asgjë nuk ruhet.", url: "chatcompass.vercel.app" },
+      app: { title: "ChatCompass", text: "Të rinjtë mund të kontrollojnë një bisedë falas dhe në mënyrë anonime. Ne nuk i ruajmë bisedat.", url: "chatcompass.vercel.app" },
     },
   },
   glossary: {

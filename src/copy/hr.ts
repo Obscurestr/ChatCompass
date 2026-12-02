@@ -27,7 +27,7 @@ export const hr: Copy = {
       failed: "Čitanje snimke ovaj put nije uspjelo. Umjesto toga možeš zalijepiti poruke.",
       tooMany: "Odjednom možeš dodati najviše 5 snimki zaslona.",
     },
-    disclosure: "Tvoj tekst ide AI servisu samo za ovu provjeru. Ne spremamo ga.",
+    disclosure: "Tvoj tekst ide AI servisu samo za ovu provjeru. Mi ga ne spremamo, a AI servis ga briše u roku od 30 dana i ne koristi ga za učenje.",
     tooShort: "Zalijepi nekoliko poruka ili napiši par rečenica o tome što se događa.",
     tooLong: "To je puno teksta. Zalijepi samo zadnje poruke ili dio koji te najviše brine.",
     counter: (n: number) => `${num(n)} / ${num(MAX_CHARS)}`,
@@ -201,7 +201,7 @@ export const hr: Copy = {
 
   error: {
     title: "Provjera nije uspjela",
-    generic: "Ovaj put nismo mogli pročitati poruke. Tvoj tekst nije nigdje spremljen.",
+    generic: "Ovaj put nismo mogli pročitati poruke. Mi tvoj tekst nismo spremili.",
     offline: "Izgleda da nisi na internetu. Provjeri vezu i pokušaj ponovno.",
     rateLimited: "Bilo je puno provjera u kratkom vremenu. Pričekaj nekoliko minuta i pokušaj ponovno.",
     retry: "Pokušaj ponovno",

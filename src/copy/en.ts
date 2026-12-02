@@ -24,7 +24,7 @@ export const en = {
       failed: "Reading the screenshot didn't work this time. You can paste the messages instead.",
       tooMany: "You can add up to 5 screenshots at a time.",
     },
-    disclosure: "Your text goes to an AI service for this check only. It isn't saved.",
+    disclosure: "Your text goes to an AI service for this check only. We don't keep it, and the AI service deletes it within 30 days without training on it.",
     tooShort: "Paste a few messages, or write a couple of sentences about what's happening.",
     tooLong: "That's a lot. Paste just the latest messages, or the part that worries you most.",
     counter: (n: number) => `${n.toLocaleString("en")} / ${MAX_CHARS.toLocaleString("en")}`,
@@ -204,7 +204,7 @@ export const en = {
 
   error: {
     title: "The check didn't run",
-    generic: "We couldn't read the messages this time. Your text wasn't saved anywhere.",
+    generic: "We couldn't read the messages this time. We didn't keep your text.",
     offline: "Looks like you're offline. Check your connection, then try again.",
     rateLimited: "There were a lot of checks in a short time. Wait a few minutes, then try again.",
     retry: "Try again",
